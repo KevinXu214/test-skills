@@ -1,0 +1,15 @@
+{
+  "name": "company-common-knowledge-plugin",
+  "version": "1.0.0",
+  "description": "Company common knowledge plugin with writing style and microalgae knowledge skills.",
+  "author": {
+    "name": "Your Company"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Company Common Knowledge Plugin",
+    "shortDescription": "Company writing style and microalgae knowledge skills",
+    "developerName": "Your Company",
+    "category": "Productivity"
+  }
+}
