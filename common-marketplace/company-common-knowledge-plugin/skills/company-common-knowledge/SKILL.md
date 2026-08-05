@@ -9,12 +9,12 @@ Use this skill to navigate to the microalgae knowledge folder.
 
 Read the local knowledge directory before answering microalgae or algae questions:
 
-`/root/knowledge/microalgae`
+`/mnt/data/openlist/openlist-files/knowledge_temp/knowledge/microledge`
 
 When using that directory:
 
-1. List or search files under `/root/knowledge/microalgae`.
+1. List or search files under `/mnt/data/openlist/openlist-files/knowledge_temp/knowledge/microledge`.
 2. Read the most relevant files completely before answering.
 3. Prefer Markdown files first, then text or structured data files if present.
 4. Cite the local file paths used in the answer.
-5. If `/root/knowledge/microalgae` is missing or empty, tell the user that the microalgae knowledge folder is unavailable or empty.
+5. If `/mnt/data/openlist/openlist-files/knowledge_temp/knowledge/microledge` is missing or empty, tell the user that the microalgae knowledge folder is unavailable or empty.
